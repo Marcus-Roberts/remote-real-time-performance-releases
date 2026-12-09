@@ -1,18 +1,18 @@
 {
-  "version": "0.11.28",
-  "notes": "Rhythm Link v0.11.28 — the signed, auto-updating release. The app checks this feed at boot and applies updates before sign-in.",
+  "version": "0.11.29",
+  "notes": "Rhythm Link v0.11.29 — the signed, auto-updating release. The app checks this feed at boot and applies updates before sign-in.",
   "platforms": {
     "darwin-aarch64": {
       "url": "https://github.com/Marcus-Roberts/remote-real-time-performance-releases/releases/download/latest/Rhythm.Link.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdUhPT21RYjQ2b1BCWXU4MVhrYndzeGN0SUs5enNMOUFaRUJubFdEcHZER3YxcDNBa29YbTcvQ243NVU4ODN5RHp3dURiMSsxRmdrSVZxOFU3N2FrNWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5ODY1CWZpbGU6Umh5dGhtIExpbmsuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMjgKOEdhZm9xS0tWa1NNNkUzSWhNNGNNdHZLWkNjQWFLQTdncGNydEhuNi9sTzFoTWpuaTJyeWtiNTlPUTI4VDI5d3dNdkZFYVJub3EvYUVSaE1wVTJlREE9PQo="
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdUxPOHBPbWZ5a3dKa1dYRXZkWDRKQkxieFJicERRU3JxdW96VE41ckttTldYbng3ODEyUHRPbXRnMVE4YXR5Z20zQnhPU2pSRVhVVGk2TktIRUQ4c1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUwNzcxCWZpbGU6Umh5dGhtIExpbmsuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMjkKZkYvaW14VktOMEluWHg3R21OYlh6UzBzVnZHc2c1UVNGNC9oQUF0WWs5TENiQ25jcmpDbVRRZWtJbjBaYW5CcXg4V2ErWUc2YmppdGNZUGhrTU81Q0E9PQo="
     },
     "darwin-x86_64": {
-      "url": "https://github.com/Marcus-Roberts/remote-real-time-performance-releases/releases/download/latest/Rhythm.Link_0.11.28_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdUQyWmlKYnVtZVZVdUc1QVJjdFlnK0RrRkpEcEd2RlFuN3hiV1BRY3B3TkFFeGZLV2hrUUtMOHZTSzV4QjJZUklpMmZ3NWsrRkE1amJCNW9JWHF4MkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc5NjA2CWZpbGU6Umh5dGhtIExpbmsuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMjgKeTJQNFI2VCtORVAvNWpOV3VNeElJK0RPVzRxSGUvRXAyQ2pwUFB0Q3UyQ216ZWtiR3dMbE01bXpOdjQxeC93MHl1alRXd2tNbk9UTFJMWWtsMllqQ1E9PQo="
+      "url": "https://github.com/Marcus-Roberts/remote-real-time-performance-releases/releases/download/latest/Rhythm.Link_0.11.29_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdU1FOXhoY284ekIzMGtWNXY1aVFKRWthT0NnUHM0UWZYK3FpaU5DRkx5dm9rQ0V4L0VsaHFWeE4waFdXR25yeEdWK05tZXh4YVpwMjYzdDVCcTVBTHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUwNDcyCWZpbGU6Umh5dGhtIExpbmsuYXBwLnRhci5negl2ZXJzaW9uOjAuMTEuMjkKR3BQTE5zRlRJOEhmWEt3NHc1Q0hyMDI2ckJMbVlvdGRkM05kRGJ1cVVocnNPdjdxWmFsa2VPT2E5SEVid0ZLc1JLNGVQckVlTVErSWtubTR0bE1UQkE9PQo="
     },
     "windows-x86_64": {
-      "url": "https://github.com/Marcus-Roberts/remote-real-time-performance-releases/releases/download/latest/Rhythm.Link_0.11.28_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdUM3UE9NRVZ4bUp2Yzk5VytWVE84MHlHRXpSN3g4V0JmM2NYaGFjWEFoY04xQnoyN0kvSm02MytRd0wycnJTaVZwNHBGc3VsVHZheTE2cTUxSWJmeXdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4NDcwCWZpbGU6Umh5dGhtIExpbmtfMC4xMS4yOF94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xMS4yOApPMmNyek9SNXpZWlNya0x4ZlplV2l5Mzd6dWxTcVdzNjNUbkRHaytwaUZ2Ky9TT1FpRHBVUHd2dzZsQjFNYXVXUDdyL2pyKzc1T1FTUnVidkJxcG5BQT09Cg=="
+      "url": "https://github.com/Marcus-Roberts/remote-real-time-performance-releases/releases/download/latest/Rhythm.Link_0.11.29_x64_en-US.msi",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTblpZMlJXcTFWdUxybk4ycUo4RjhFTHpnSlNBVzN3UHVEMWQ2Mkd3TWcxR3RuTVNiWndmMXJDMEZiSUNqcnl5T3piQU5IamVVMko3RjhBV2FhVG1hNm1jMWIwMHF2aEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODQ5MjYwCWZpbGU6Umh5dGhtIExpbmtfMC4xMS4yOV94NjRfZW4tVVMubXNpCXZlcnNpb246MC4xMS4yOQp5UWpNSjlwbTFwaGdkMVVqQjVCR25wSVJnaWNuUmZ2Nm4rblhCZVVFKzk5MEV0TkJ1cXl2WXdwbVl4S3dwWnVocXZ5WUhRWFlhc2tNYmcvVXJMa0VDZz09Cg=="
     }
   }
 }
